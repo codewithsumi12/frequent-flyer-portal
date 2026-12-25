@@ -275,6 +275,7 @@ export default function App() {
             <svg width="38" height="38" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 15.5v-2l-8.5-5V3.2a1.2 1.2 0 0 0-2.4 0v5.3l-8.5 5v2l8.5-2.6v5l-2.3 1.7v1.5l3.5-1 3.5 1v-1.5L13 17.9v-5l8.5 2.6z" fill="#0b1e3a" /></svg>
           </div>
           <h1>Frequent Flyer Portal</h1>
+          <img src="https://images.unsplash.com/photo-1474302770737-173ee21bab63?w=900&q=80" alt="Airplane taking off" style={{ width: '100%', height: 150, objectFit: 'cover', borderRadius: 14, marginBottom: 18, filter: 'grayscale(35%)' }} />
           <p className="muted">Every mile counts. Sign in to manage members, credit flight miles and redeem rewards in seconds.</p>
           <button
             type="button"
@@ -315,6 +316,30 @@ export default function App() {
           </div>
         </div>
       </header>
+
+      <section className="hero" aria-label="About the programme">
+        <div className="hero-text">
+          <span className="eyebrow">Loyalty Programme</span>
+          <h2>Turn every journey into your next one</h2>
+          <p>
+            Members earn miles on every flight and redeem them for award tickets,
+            lounge access, upgrades and extra baggage. Floor staff manage the
+            whole programme from this portal — no paper, no spreadsheets.
+          </p>
+          <div className="hero-points">
+            <div><strong>4 tiers</strong><span>Blue to Platinum</span></div>
+            <div><strong>Instant</strong><span>Miles credit</span></div>
+            <div><strong>6 rewards</strong><span>In catalogue</span></div>
+          </div>
+        </div>
+        <div className="hero-img">
+          <img
+            src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1400&q=80"
+            alt="Airplane wing above the clouds at sunset"
+            loading="lazy"
+          />
+        </div>
+      </section>
 
       <section className="stats-bar" aria-label="Programme summary">
         <div><strong>{fmt(stats.members)}</strong><span>Members</span></div>
